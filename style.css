@@ -1,0 +1,97 @@
+*{
+    box-sizing: border-box;    
+ }
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: burlywood;
+} 
+.form-container h2 {
+    display: inline-block;
+    text-align: center;
+    margin-top: 0rem;
+    padding: 1rem;
+    gap: 2rem;
+}
+form[hidden]{
+    display: none;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    width: 20rem;
+    border: 2px solid black;
+    border-radius: 10px;
+    gap: .5rem;
+    background-color: #D7D9D7;
+}
+select,input{
+    background-color:azure ;
+    border-radius: 5px;
+    width: 100%;
+    padding: .5rem;
+}
+
+#submit{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    height: 1rem;
+    padding: 1rem;
+    margin-top:.75rem;
+    border-radius: 5px;
+    text-align: center ;
+    background-color: #B48EAE;
+
+}
+button:hover {
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+#add-btn{
+    width: 3rem;
+    height: 3rem;
+    background-color:rgba(11, 130, 43, 0.693);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    align-self: center;
+}
+
+
+.expense-list ul{
+        list-style-type: none;
+        padding: 0;
+        width: 20rem;
+}
+
+
+.expense-list li{
+    display: flex;
+    justify-content: space-between;
+    background-color: #646E68;
+    color:black;
+    font-family: cursive;
+    font-size: 1.1rem;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: .5rem;
+
+}
+
+.expense-list p{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    font-weight: bold;
+    font-size: 2rem;
+}
+.delete-btn{
+    height: 1.6rem;
+    color: #646E68;
+    background-color: white ;
+}
